@@ -1,8 +1,4 @@
-- 👋 Hi, I’m @vani230
-- 👀 I’m interested in ... Vídeo Juegos
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
+
 
 <!---
 vani230/vani230 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
